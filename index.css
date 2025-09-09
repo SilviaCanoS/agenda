@@ -1,0 +1,197 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: black;
+}
+
+#principal, #modalForm{
+    width: 80%;
+    border-radius: 15px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+
+#principal{
+    background-color: rgb(34, 0, 21);
+    box-shadow: 0 0 1.5rem rgb(255, 77, 243);
+    border: .1rem solid rgba(228, 213, 213, 0.5);
+    color: rgb(237, 207, 235);
+    text-shadow: .3rem .3rem 2px rgba(255, 77, 243, 0.5);
+    min-width: 310px;
+}
+
+#modalForm{
+    background-color: rgb(1, 13, 57);
+    box-shadow: 0 0 1.5rem rgb(77, 234, 255);
+    border: .1rem solid rgba(218, 231, 242, 0.5);
+    color: rgb(207, 214, 237);
+    text-shadow: .3rem .3rem 2px rgba(77, 77, 255, 0.5);
+    min-width: 567px;
+    max-width: 700px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 2rem 1.5rem;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(237, 207, 235);
+}
+
+article{
+    padding: 2rem;
+    font-size: 2rem;
+}
+
+button{
+    cursor: pointer;
+}
+
+#articleDown{
+    display: flex;
+    justify-content: right;
+}
+
+#addContact{
+    background-color: rgb(144, 2, 123);
+    border: none;
+    border-radius: 15px;
+    padding: .5rem;
+    font-size: 1rem;
+    width: fit-content;
+    color: rgb(237, 207, 235);
+    text-shadow: .3rem .3rem 2px rgba(255, 77, 243, 0.5);
+}
+
+#addContact:hover{
+    background-color: rgb(65, 9, 57);
+    box-shadow: 0 0 1.5rem rgb(255, 77, 243);
+    border: .1rem solid rgba(228, 213, 213, 0.5);
+}
+
+#principal main{
+    padding: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    overflow-y: auto;
+}
+
+#modalForm main{
+    padding: 1vh 3vh;
+}
+
+.contact{
+    width: 15rem;
+    height: 15rem;
+    border-radius: 50%;
+    background-color: rgb(77, 27, 57);
+    margin: 0 1.5rem 3rem 1.5rem;
+    box-shadow: 0 0 1.5rem rgb(255, 77, 243);
+    border: .1rem solid rgba(228, 213, 213, 0.5)
+}
+
+.photoContainer{
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    margin: 5%;
+    background-image: url('photo.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+.contactData{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    color: rgba(0, 0, 0, 0);
+    text-shadow: none;
+}
+
+.name{
+    align-items: flex-end;
+}
+
+.contact::selection{
+    background-color: rgba(0, 0, 0, 0);
+    color: rgba(0, 0, 0, 0);
+}
+
+.contact:hover{
+    background-color: rgb(65, 9, 57);
+}
+
+.contact:hover .photoContainer{
+    background-image: none;
+}
+
+.photoContainer:hover .contactData{
+    color: rgb(237, 207, 235);
+    text-shadow: .3rem .3rem 2px rgba(255, 77, 243, 0.5);
+}
+
+.contact:hover::selection{
+    color: rgb(237, 207, 235);
+}
+
+/********************************************************************/
+/*Modal Form*/
+#modalForm h1 {
+    text-align: center;
+    padding: 3vh;
+    font-size: 2rem;
+}
+
+label{
+    width: 100%;
+    display: block;
+    padding: 15px 0;
+}
+
+.question {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5vh;
+}
+
+.multiple{
+    padding-left: 5vh;
+}
+
+input{
+    color: rgb(207, 214, 237);
+    background-color: rgb(14, 82, 107);
+}
+
+input:hover{
+    background-color: rgb(9, 136, 200);
+}
+
+.boton {
+    display: flex;
+    justify-content: center;
+    padding: 2vh;
+}
+
+input[type="submit"] {
+    background-color: rgb(9, 136, 200);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: rgb(11, 11, 105);
+    box-shadow: 0 0 1.5rem rgb(77, 234, 255);
+    border: .1rem solid rgba(218, 231, 242, 0.5);
+}

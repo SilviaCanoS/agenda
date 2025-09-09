@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+</head>
+<body>
+    <div id="principal">
+        <nav>
+            <a class="alphabet" href="">A</a>
+            <a class="alphabet" href="">B</a>
+            <a class="alphabet" href="">C</a>
+            <a class="alphabet" href="">D</a>
+            <a class="alphabet" href="">E</a>
+            <a class="alphabet" href="">F</a>
+            <a class="alphabet" href="">G</a>
+            <a class="alphabet" href="">H</a>
+            <a class="alphabet" href="">I</a>
+            <a class="alphabet" href="">J</a>
+            <a class="alphabet" href="">K</a>
+            <a class="alphabet" href="">L</a>
+            <a class="alphabet" href="">M</a>
+            <a class="alphabet" href="">N</a>
+            <a class="alphabet" href="">O</a>
+            <a class="alphabet" href="">P</a>
+            <a class="alphabet" href="">Q</a>
+            <a class="alphabet" href="">R</a>
+            <a class="alphabet" href="">S</a>
+            <a class="alphabet" href="">T</a>
+            <a class="alphabet" href="">U</a>
+            <a class="alphabet" href="">V</a>
+            <a class="alphabet" href="">W</a>
+            <a class="alphabet" href="">X</a>
+            <a class="alphabet" href="">Y</a>
+            <a class="alphabet" href="">Z</a>
+        </nav>
+        <article>
+            <h1>Agenda</h1>
+            <div id="articleDown">
+                <button id="addContact" onclick="addUserWindow()">
+                    <p>Add new contact</p>
+                </button>
+            </div>
+        </article>
+        <main>
+            <button class="contact">
+                <div class="photoContainer">
+                    <p class="contactData name">Silvia Cano</p>
+                    <p class="contactData">silvia.cano@solera.com</p>
+                </div>
+            </button>
+            <button class="contact">
+                <div class="photoContainer">
+                    <p class="contactData name">Silvia Cano</p>
+                    <p class="contactData">silvia.cano@solera.com</p>
+                </div>
+            </button>
+            <button class="contact">
+                <div class="photoContainer">
+                    <p class="contactData name">Silvia Cano</p>
+                    <p class="contactData">silvia.cano@solera.com</p>
+                </div>
+            </button>
+        </main>
+    </div>
+    <div id="modalForm">
+        <article>
+            <h1>Contact information</h1>     
+        </article>
+        <main>
+            <form action="https://formsubmit.co/silvia.cano@solera.com" method="post">
+                <label for="nombre">
+                    <div class="question">
+                        <p>What's your name?</p>
+                        <input type="text" id="nombre" name="nombre" autocomplete="name" autocapitalize="words" required>
+                    </div>
+                </label>
+                <label for="email">
+                    <div class="question">
+                        <p>What's your email?</p>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                </label>
+                <label for="color"> 
+                    <div class="question">
+                        <p>What's your favourite color?</p>
+                        <input type="color" id="color" name="color">
+                    </div>
+                </label>
+                <label for="fecha">
+                    <div class="question">
+                        <p>What's your date of birth?</p>
+                        <input type="date" id="fecha" name="fecha">
+                    </div>
+                </label>
+                <label for="telefono">
+                    <div class="question">
+                        <p>What's your phone number?</p>
+                        <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+                    </div>
+                </label>
+                <label for="lugar">
+                    <p class="multiple">Which place do you prefer?</p>
+                    <div class="question">
+                        <label>
+                            <input type="radio" name="lugar" value="beach">
+                            Beach
+                        </label>
+                        <label>
+                            <input type="radio" name="lugar" value="forest">
+                            Forest
+                        </label>
+                        <label>
+                            <input type="radio" name="lugar" value="mountain">
+                            Mountain
+                        </label>
+                        <label>
+                            <input type="radio" name="lugar" value="jungle">
+                            Jungle
+                        </label>
+                        <label>
+                            <input type="radio" name="lugar" value="desert">
+                            Desert
+                        </label>
+                    </div>
+                </label>
+                <label for="lenguajes">
+                    <p class="multiple">Which programming languages do you know?</p>
+                    <div class="question">
+                        <label>
+                            <input type="checkbox" name="lenguajes" value="javascript">
+                            JavaScript
+                        </label>
+                        <label>
+                            <input type="checkbox" name="lenguajes" value="java">
+                            Java
+                        </label>
+                        <label>
+                            <input type="checkbox" name="lenguajes" value="csharp">
+                            C#
+                        </label>
+                        <label>
+                            <input type="checkbox" name="lenguajes" value="Python">
+                            Python
+                        </label>
+                    </div>
+                </label>
+                <label for="hora">
+                    <div class="question">
+                        <p>What time do you go to bed?</p>
+                        <input type="time" id="hora" name="hora">
+                    </div>
+                </label>
+                <label for="baile">
+                    <div class="question">
+                        <p>How much do you love dancing?</p>
+                        <input type="range" id="baile" name="baile" min="0" max="10">
+                    </div>
+                </label>
+                <div class="boton">
+                    <input type="submit" value="Guardar">
+                </div>
+            </form>
+        </main>
+    </div>
+</body>
+</html>

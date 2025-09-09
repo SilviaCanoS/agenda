@@ -1,0 +1,71 @@
+*{
+    background-color: rgb(0, 0, 0);
+    padding: 0;
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+main {
+    width: 80%;
+    border-radius: 15px;
+    margin: 2rem auto;
+    padding: 2rem;
+    box-shadow: 0 0 1.5rem rgb(255, 255, 255);
+    border: .1rem solid rgba(255, 255, 255, 0.5);
+    color: rgb(255, 255, 255);
+    text-shadow: .3rem .3rem 2px rgba(255, 255, 255, 0.5);
+    max-width: 460px;
+    min-width: 440px;
+}
+
+h1 {
+    text-align: center;
+    padding: 3vh;
+    font-size: 2rem;
+}
+
+p{
+    margin: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.field{
+    color: rgba(255, 255, 255, 0.5);
+    text-shadow: none;
+}
+
+#buttons{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 1rem;
+}
+
+.clickable{
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+}
+
+.clickable a{
+    text-decoration: none;
+}
+
+.clickable p{
+    color: rgb(0, 0, 0);
+    text-shadow: .1rem .1rem 2px rgba(0, 0, 0, 0.5);
+    background-color: rgb(255, 255, 255);
+    border: none;
+}
+
+.clickable:hover, .clickable:hover p{
+    color: rgb(255, 255, 255);
+    text-shadow: .1rem .1rem 2px rgba(255, 255, 255, 0.5);
+    background-color: rgb(0, 0, 0);
+}
+
+.clickable:hover {
+    color: rgb(255, 255, 255);
+    box-shadow: 0 0 1.5rem rgba(255, 255, 255, 0.5);
+    border: .1rem solid rgba(255, 255, 255, 0.5);
+}

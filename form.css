@@ -1,0 +1,79 @@
+*{
+    background-color: rgb(1, 13, 57);
+    padding: 0;
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+#modalForm {
+    width: 80%;
+    border-radius: 15px;
+    margin: 2rem auto;
+    padding: 2rem;
+    box-shadow: 0 0 1.5rem rgb(77, 234, 255);
+    border: .1rem solid rgba(218, 231, 242, 0.5);
+    color: rgb(207, 214, 237);
+    text-shadow: .3rem .3rem 2px rgba(77, 77, 255, 0.5);
+    min-width: 567px;
+    max-width: 700px;
+}
+
+#close{
+    background-color: rgb(1, 60, 90);
+    color: rgb(207, 214, 237);
+    border: none;
+    padding: .3rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+h1 {
+    text-align: center;
+    padding: 3vh;
+    font-size: 2rem;
+}
+
+main{
+    padding: 1vh 3vh;
+}
+
+label{
+    width: 100%;
+    display: block;
+    padding: 15px 0;
+}
+
+.question {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5vh;
+}
+
+input{
+    color: rgb(207, 214, 237);
+    background-color: rgb(14, 82, 107);
+}
+
+input:hover{
+    background-color: rgb(9, 136, 200);
+}
+
+.boton {
+    display: flex;
+    justify-content: center;
+    padding: 2vh;
+}
+
+input[type="submit"]{
+    background-color: rgb(9, 136, 200);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover, #close:hover{
+    background-color: rgb(11, 11, 105);
+    box-shadow: 0 0 1.5rem rgb(77, 234, 255);
+    border: .1rem solid rgba(218, 231, 242, 0.5);
+}

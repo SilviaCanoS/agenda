@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div id="modalForm">
+        <article>
+            <div>
+                <button id="close">X</button>
+            </div>
+            <h1>Contact information</h1>     
+        </article>
+        <main>
+            <form action="https://formsubmit.co/silvia.cano@solera.com" method="post">
+                <label for="nombre">
+                    <div class="question">
+                        <p>What's your name?</p>
+                        <input type="text" id="nombre" name="nombre" autocomplete="name" autocapitalize="words" required>
+                    </div>
+                </label>
+                <label for="email">
+                    <div class="question">
+                        <p>What's your email?</p>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                </label>
+                <div class="boton">
+                    <input type="submit" value="Guardar">
+                </div>
+            </form>
+        </main>
+    </div>
+</body>
+</html>
